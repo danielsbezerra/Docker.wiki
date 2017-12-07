@@ -53,6 +53,3 @@ docker image rm $(docker image ls -q)
 ### Cria uma nova imagem com as mudanças do contêiner
 docker container commit [container] [REPOSITORY[:TAG]]
 Ex.: docker commit 3b64e4b39127 imagemnginx:1.0
-## SQL Server
-docker run -e 'ACCEPT_EULA=Y' -e 'SA_PASSWORD=Senha012' -p 1400:1433 -v sqlvolume:/var/opt/mssql -d  microsoft/mssql-server-linux:2017-latest
-docker container rename [container] sqldw
