@@ -6,7 +6,9 @@ $ docker run --name mariadb-glpi -v /var/opt/mariadb/data:/var/opt/mariadb/data 
 $ docker run --name mariadb-glpi -v /var/opt/mariadb/data:/var/opt/mariadb/data -e MYSQL_ROOT_PASSWORD=Senh@Maria -e MYSQL_DATABASE=glpi -p 3306:3306 -d mariadb
 
 ### Comandos no MariaDB
-mysql -p show databases;
+mysql -u usr_glpi;
+mysql -u root -p;
+show databases;
 use glpi;
 show tables;
 
