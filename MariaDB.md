@@ -11,9 +11,8 @@ $ mysql glpi < /var/opt/mariadb/data/banco_glpi.sql
 ### Restaura banco GLPI com senha
 $ mysql -p glpi < /var/opt/mariadb/data/banco_glpi.sql
 
-## --Comandos no MariaDB
-mysql -p
-show databases
+### Comandos no MariaDB
+mysql -p show databases
 use glpi
 show tables
 ### Cria usuário se instanciou sem senha
