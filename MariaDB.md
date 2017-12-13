@@ -19,5 +19,5 @@ $ mysql glpi < /var/opt/mariadb/data/banco_glpi.sql
 $ mysql -p glpi < /var/opt/mariadb/data/banco_glpi.sql
 
 ### Cria usuário se instanciou sem senha
-CREATE USER 'usr_glpi'@'localhost' IDENTIFIED BY 'Senh@Glpi';
+CREATE USER 'usr_glpi'@'%' IDENTIFIED BY 'Senh@Maria';
 GRANT ALL PRIVILEGES ON * . * TO 'usr_glpi';
