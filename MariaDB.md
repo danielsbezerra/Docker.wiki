@@ -5,10 +5,10 @@ $ docker run --name mariadb-glpi -v /var/opt/mariadb/data:/var/opt/mariadb/data 
 ### Com senha
 $ docker run --name mariadb-glpi -v /var/opt/mariadb/data:/var/opt/mariadb/data -e MYSQL_ROOT_PASSWORD=Senh@Maria -e MYSQL_DATABASE=glpi -p 3306:3306 -d mariadb
 
-### Resuatura banco GLPI sem senha
+### Restaura banco GLPI sem senha
 $ docker exec -it idcontainer /bin/bash
 $ mysql glpi < /var/opt/mariadb/data/banco_glpi.sql
-### Resuatura banco GLPI com senha
+### Restaura banco GLPI com senha
 $ mysql -p glpi < /var/opt/mariadb/data/banco_glpi.sql
 
 ## --Comandos no MariaDB
