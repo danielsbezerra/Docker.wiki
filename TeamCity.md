@@ -1,0 +1,1 @@
+Token para login com super user é usuário em branco e senha "6552554679461822937".
