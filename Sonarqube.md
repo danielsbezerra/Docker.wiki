@@ -1,1 +1,1 @@
- docker-sonarqube/recipes.md
+[Run SonarQube with a PostgreSQL database](https://github.com/SonarSource/docker-sonarqube/blob/master/recipes.md)
