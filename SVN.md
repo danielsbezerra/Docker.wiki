@@ -1,1 +1,3 @@
 docker run --name svn-server-hook --detach --volume /home/svn:/var/opt/svn --publish 3690:3690 garethflowers/svn-server
+
+docker exec -it svn-server-hook svnadmin create new-repo
