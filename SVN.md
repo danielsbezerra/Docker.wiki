@@ -4,12 +4,13 @@ docker run -d --name svn-server -v <hostpath>:/home/svn -p 80:80 -p 3960:3960 el
 
 docker exec -t svn-server htpasswd -b /etc/subversion/passwd dbezerra labgti2017
 
-Cria repositório: 
+Cria repositório:
+
 docker exec -it svn-server svnadmin create /home/svn/hook-test-repo
 
 chmod 777 /home/svn/hook-test-repo
 
-Instala o bash e o nano
+Instala o bash e o nano:
 
 $ apk update
 
