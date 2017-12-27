@@ -10,6 +10,7 @@ docker exec -it svn-server svnadmin create /home/svn/hook-test-repo
 chmod 777 /home/svn/hook-test-repo
 
 Instala o bash e o nano
+
 $ apk update
 
 $ apk upgrade
