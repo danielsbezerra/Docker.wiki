@@ -11,6 +11,9 @@ chmod 777 /home/svn/hook-test-repo
 
 Instala o bash e o nano
 $ apk update
+
 $ apk upgrade
+
 $ apk add bash
+
 $ apk add nano
