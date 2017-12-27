@@ -1,7 +1,9 @@
-docker run --name svn-server-hook --detach --volume /home/svn:/var/opt/svn --publish 3690:3690 garethflowers/svn-server
+https://store.docker.com/community/images/elleflorio/svn-server
+
+docker run -d --name svn-server -v <hostpath>:/home/svn -p 80:80 -p 3960:3960 elleflorio/svn-server
 
 Cria repositório: 
-docker exec -it svn-server-hook svnadmin create new-repo
+docker exec -it svn-server svnadmin create new-repo
 
 Instala o bash e o nano
 $ apk update
