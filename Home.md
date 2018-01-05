@@ -1,6 +1,6 @@
 # Welcome to the Docker wiki!
 ## Dicas Linux
-### Editar o ~./bashrc para adicionar aliases
+### Editar o ~/.bashrc para adicionar aliases
 
 alias ls="ls -lhap --block-size=M"
 
