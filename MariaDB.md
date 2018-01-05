@@ -17,9 +17,9 @@ Obs.: pode ser necessário criar o banco 'glpi' antes
 
 $ docker exec -it idcontainer /bin/bash
 
-$ mysql glpi < /var/opt/mariadb/data/banco_glpi.sql
+$ mysql < /var/opt/mariadb/data/banco_glpi.sql
 ### Restaura banco GLPI com senha
-$ mysql -p glpi < /var/opt/mariadb/data/banco_glpi.sql
+$ mysql -p < /var/opt/mariadb/data/banco_glpi.sql
 
 ### Cria usuário se instanciou sem senha
 CREATE USER 'usr_glpi'@'%' IDENTIFIED BY 'Senh@Maria';
