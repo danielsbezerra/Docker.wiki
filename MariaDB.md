@@ -8,12 +8,14 @@ $ docker run --name mariadb-glpi -v /var/opt/mariadb/data:/var/opt/mariadb/data 
 ### Comandos no MariaDB
 mysql -u root -p;
 show databases;
-use glpi;
+
+use bd_xyz;
+
 show tables;
 
 ### Restaura banco GLPI sem senha
 
-Obs.: pode ser necessário criar o banco 'glpi' antes
+Obs.: pode ser necessário criar o banco antes (create database 'bd_abc')
 
 $ docker exec -it idcontainer /bin/bash
 
