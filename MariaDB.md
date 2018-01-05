@@ -11,7 +11,9 @@ show databases;
 use glpi;
 show tables;
 
-### Restaura banco GLPI sem senha (pode ser necessário criar o schema 'glpi' antes)
+### Restaura banco GLPI sem senha
+
+Obs.: pode ser necessário criar o banco 'glpi' antes
 
 $ docker exec -it idcontainer /bin/bash
 
