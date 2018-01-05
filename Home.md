@@ -1,5 +1,14 @@
 # Welcome to the Docker wiki!
-## Dicas
+## Dicas Linux
+### Distribuição e versão
+
+Editar o ~./bashrc para adicionar aliases
+
+alias ls="ls -lhap --block-size=M"
+
+alias cls="clear"
+
+
 ### Distribuição e versão
 
 $ cat /etc/os-release
