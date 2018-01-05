@@ -11,10 +11,11 @@ show databases;
 use glpi;
 show tables;
 
-### Restaura banco GLPI sem senha
+### Restaura banco GLPI sem senha (pode ser necessário criar o schema 'glpi' antes)
+
 $ docker exec -it idcontainer /bin/bash
 
-$ mysql glpi < /var/opt/mariadb/data/banco_glpi.sql (pode ser necessário criar o schema 'glpi' antes
+$ mysql glpi < /var/opt/mariadb/data/banco_glpi.sql
 ### Restaura banco GLPI com senha
 $ mysql -p glpi < /var/opt/mariadb/data/banco_glpi.sql
 
