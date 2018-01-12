@@ -1,4 +1,7 @@
+Docker Store
 https://store.docker.com/community/images/elleflorio/svn-server
+
+Passo a passo completo em https://medium.com/@elle.florio/the-svn-dockerization-84032e11d88d
 
 docker run -d --name svn-server -v hostpath:/home/svn -p 80:80 -p 3960:3960 elleflorio/svn-server
 
