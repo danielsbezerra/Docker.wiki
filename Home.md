@@ -17,6 +17,10 @@ $ service docker status
 
 $ service docker start
 
+## Adicionar usuário ao grupo docker
+- não precisar de sudo em todo comando
+
+sudo usermod -aG docker $USER
 
 ### Apagar imagens intermediárias
 
