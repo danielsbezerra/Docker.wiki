@@ -10,6 +10,14 @@ alias cls="clear"
 ### Distribuição e versão
 
 $ cat /etc/os-release
+
+
+##Iniciar o Docker deamon server
+$ service docker status
+
+$ service docker start
+
+
 ### Apagar imagens intermediárias
 
 Quando do build ou download de imagens do Docker Hub, o Docker cria imagens intermediárias (tag <.none.>), por isso, após este processo, é interessante que seja executado o seguinte comando para limpar estas imagens:
