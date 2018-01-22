@@ -12,7 +12,7 @@ alias cls="clear"
 $ cat /etc/os-release
 
 
-##Iniciar o Docker deamon server
+## Iniciar o Docker deamon server
 $ service docker status
 
 $ service docker start
