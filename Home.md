@@ -6,6 +6,8 @@ alias ls="ls -lhap --block-size=M"
 
 alias cls="clear"
 
+### Arquivos de dados em outro host que não o Docker Host
+- requer previamente no host: sudo mount.cifs //gtidbezerra/e$ ./gtidbezerra-drv-e -o user=dbezerra)
 
 ### Distribuição e versão
 
