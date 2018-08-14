@@ -2,10 +2,10 @@
 
 
 ## Registry
-A service responsible for hosting and distributing images. The default registry is the Docker Hub.
+A service responsible for hosting and distributing images. The default registry is the Docker Hub, Google Container Registry, AWS Container Registry etc.
 
 ## Repository
-A collection of related images (usually providing different versions of the same application or service).
+A collection of related images, usually providing different versions of the same application or service.
 
 ## Tag
 An alphanumeric identifier attached to images within a repository (e.g., 14.04 or stable ).
