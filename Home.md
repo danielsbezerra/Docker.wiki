@@ -1,18 +1,14 @@
 # Welcome to the Docker wiki!
-## Dicas Linux
-### Editar o ~/.bashrc para adicionar aliases
 
-alias ls="ls -lhap --block-size=M"
 
-alias cls="clear"
+## Registry
+A service responsible for hosting and distributing images. The default registry is the Docker Hub.
 
-### Arquivos de dados em outro host que não o Docker Host
-- requer previamente no host: sudo mount.cifs //gtidbezerra/e$ ./gtidbezerra-drv-e -o user=dbezerra)
+## Repository
+A collection of related images (usually providing different versions of the same application or service).
 
-### Distribuição e versão
-
-$ cat /etc/os-release
-
+## Tag
+An alphanumeric identifier attached to images within a repository (e.g., 14.04 or stable ).
 
 ## Iniciar o Docker deamon server
 $ service docker status
