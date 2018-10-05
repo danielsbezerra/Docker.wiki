@@ -27,8 +27,8 @@ Quando do build ou download de imagens do Docker Hub, o Docker cria imagens inte
 docker image prune -f
 
 
-##Runtime directory and storage driver
-You may want to control the disk space used for Docker images, containers, and volumes by moving it to a separate partition. To accomplish this, set the following flags in the daemon.json file:
+## Runtime directory and storage driver
+You may want to control the disk space used for Docker images, containers, and volumes by moving it to a separate partition. To accomplish this, set the following flags in the daemon.json (/etc/docker) file:
 
 {
     "data-root": "/mnt/docker-data",
