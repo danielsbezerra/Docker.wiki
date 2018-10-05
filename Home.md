@@ -25,3 +25,12 @@ sudo usermod -aG docker $USER
 Quando do build ou download de imagens do Docker Hub, o Docker cria imagens intermediárias (tag <.none.>), por isso, após este processo, é interessante que seja executado o seguinte comando para limpar estas imagens:
 
 docker image prune -f
+
+
+##Runtime directory and storage driver
+You may want to control the disk space used for Docker images, containers, and volumes by moving it to a separate partition. To accomplish this, set the following flags in the daemon.json file:
+
+{
+    "data-root": "/mnt/docker-data",
+    "storage-driver": "overlay"
+}
