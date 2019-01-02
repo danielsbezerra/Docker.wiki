@@ -49,9 +49,9 @@ docker image ls ou docker images
 docker image -rm [image id] ou docker rmi -f [image id]
 ### Delete many imagens
 docker image rm $(docker image ls -q)
-### Cria uma nova imagem com as mudanças do contêiner
+### Commit container changes within the same image
 docker container commit [container] [REPOSITORY[:TAG]]
 Eg.: docker commit 3b64e4b39127 imagemnginx:1.0
-### Cria uma nova imagem com as mudanças do contêiner
+### Create new image based on existing
 docker built -t [image:tag] [path]
 Eg.: docker build -t imagemnginx:1.0 .
