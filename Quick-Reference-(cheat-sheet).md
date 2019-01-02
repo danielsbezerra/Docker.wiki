@@ -1,58 +1,57 @@
 # Get started
 https://docs.docker.com/get-started/
-## Configuração
-### Inicia serviço e cria contêiner hello-world
+## Config
+### Start and create a container
 service docker start
 docker run hello-world
-### Configura para não precisar de sudo
+### Configure not to need sudo
 sudo usermod -aG docker $USER
-## Comandos
-### Procura imagens no repositório (hub e local)
+## Commands
+### Search images (hub and local)
 docker search [image name]
-### Baixa imagem
+### Download image
 docker pull [image]
-### Cria um novo container em background (-d)
+### Create container (background -d)
 docker run -d [image name]
-### Cria um container e já entra no terminal
+### Create and interact (terminal)
 docker run -it [container] /bin/bash
-Ex.: docker run -it ubuntu /bin/bash
-### Cria um container com um determinado nome
+Eg.: docker run -it ubuntu /bin/bash
+### Create and give a name
 docker run --name [container name] [image name]
-Ex.: docker run --name ubuntu_daniel ubuntu
-### Lista containers
+Eg.: docker run --name ubuntu_daniel ubuntu
+### List
 docker container ls ou docker ps
-### Para um container
+### Stop
 docker stop [container]
-### Reinicia um container anteriormente parado
+### Restart
 docker start [container]
-### Copia arquivo de um contêiner
+### Copy files from a container
 docker cp [container]:[container path] [host path]
-### Copia arquivo para um contêiner
+### Copy files to a container
 docker cp [host path] [container]:[container path]
-### Executa comando dentro de um container
+### Execute a command
 docker exec -it [container] [command]
-Ex.: docker exec -it ubuntu ifconfig eth0
-### Atacha-se à saída e/ou entrada padrão do contêiner em execução
+Eg.: docker exec -it ubuntu ifconfig eth0
+### Attach to the container stdout
 docker container attach [container]
-Obs.: Se for um web server, por exemplo, será conectado à saída da console do processo do web server process, não necessariamente ter disponibilizada a console.
-### Mapeia a porta de um container
+### Port mapping
 docker run -it -p [host port]:[container port] [container id]
-Ex.: docker run -it -p 8080:80 nginx
-### Remove containers por status
+Eg.: docker run -it -p 8080:80 nginx
+### Remove containers by status
 docker container rm $(docker container ls -aq -f "status=exited")
-### Mostra informações de uso dos recursos
+### Show used resources
 docker stats [container]
-### Mostra informações detalhadas do contêiner
+### Show details
 docker inspect [container]
-### Lista imagens
+### List images
 docker image ls ou docker images
-### Remove imagens
+### Delete images
 docker image -rm [image id] ou docker rmi -f [image id]
-### Remove várias imagens
+### Delete many imagens
 docker image rm $(docker image ls -q)
 ### Cria uma nova imagem com as mudanças do contêiner
 docker container commit [container] [REPOSITORY[:TAG]]
-Ex.: docker commit 3b64e4b39127 imagemnginx:1.0
+Eg.: docker commit 3b64e4b39127 imagemnginx:1.0
 ### Cria uma nova imagem com as mudanças do contêiner
 docker built -t [image:tag] [path]
-Ex.: docker build -t imagemnginx:1.0 .
+Eg.: docker build -t imagemnginx:1.0 .
