@@ -1,6 +1,8 @@
-## Linux SQL Server 2017
+## Linux SQL Server 2019
 ### Original
-docker run -e 'ACCEPT_EULA=Y' -e 'SA_PASSWORD=Senha012' -p 1400:1433 -v sqlvolume:/var/opt/mssql -d  mcr.microsoft.com/mssql/server
+
+$ docker run -e 'ACCEPT_EULA=Y' -e 'SA_PASSWORD=Senha012' -p 1400:1433 -v sqlvolume:/var/opt/mssql -d  microsoft/mssql-server-linux
+
 Ex.: docker container rename [container] sqldw
 
 ### Personalizado
