@@ -7,6 +7,7 @@ $ docker run --name mariadb-glpi -v /var/opt/mariadb/data:/var/opt/mariadb/data 
 
 ### Comandos no MariaDB
 mysql -u root -p;
+
 show databases;
 
 use bd_xyz;
